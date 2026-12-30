@@ -1,0 +1,91 @@
+student_id,name,age,major,city,gpa,attendance_pct
+S001,Khalid Aldosari,24,MIS,Riyadh,2.63,91
+S002,Noura Alqahtani,23,Computer Science,Abha,3.19,96
+S003,Huda Almutairi,25,Computer Science,Dammam,3.48,90
+S004,Sara Alqahtani,21,Cybersecurity,Abha,3.48,63
+S005,Ahmed Alharbi,25,Data Science,Riyadh,4.58,64
+S006,Faisal Alshehri,20,Cybersecurity,Riyadh,3.48,93
+S007,Noura Almutairi,25,MIS,Riyadh,4.04,62
+S008,Reem Alsubaie,22,MIS,Riyadh,2.88,65
+S009,Huda Aldosari,25,Data Science,Dammam,3.48,66
+S010,Lama Alzahrani,19,MIS,Jeddah,2.46,65
+S011,Omar Alharbi,18,MIS,Abha,2.06,78
+S012,Omar Alotaibi,22,Computer Science,Riyadh,2.72,91
+S013,Faisal Aldosari,19,Data Science,Abha,4.45,89
+S014,Reem Alqahtani,20,Computer Science,Abha,4.84,65
+S015,Khalid Alzahrani,22,Cybersecurity,Jeddah,4.79,99
+S016,Khalid Alqahtani,21,MIS,Abha,4.99,96
+S017,Khalid Alsubaie,21,Cybersecurity,Abha,2.36,69
+S018,Faisal Alghamdi,19,Unknown,Riyadh,3.76,69
+S019,Omar Almutairi,21,Data Science,Riyadh,4.12,58
+S020,Khalid Alotaibi,21,Data Science,Riyadh,4.58,59
+S021,Omar Aldosari,21,MIS,Abha,2.64,63
+S022,Yousef Aldosari,21,Computer Science,Abha,4.42,76
+S023,Ahmed Alghamdi,19,Data Science,Abha,3.06,81
+S024,Faisal Alharbi,25,Unknown,Riyadh,2.18,76
+S025,Lama Almutairi,19,Computer Science,Jeddah,2.57,83
+S026,Sara Alsubaie,20,Cybersecurity,Jeddah,3.48,70
+S027,Huda Alqahtani,19,Cybersecurity,Riyadh,2.15,89
+S028,Faisal Alsubaie,18,Data Science,Jeddah,2.50,76
+S029,Lama Alshehri,25,Computer Science,Abha,3.48,65
+S030,Huda Alghamdi,24,Data Science,Abha,2.80,84
+S031,Khalid Alghamdi,22,Cybersecurity,Abha,2.46,73
+S032,Huda Alzahrani,21,Data Science,Riyadh,3.48,58
+S033,Huda Alshehri,18,Cybersecurity,Unknown,2.17,76
+S034,Yousef Alghamdi,19,Computer Science,Riyadh,3.79,98
+S035,Omar Alqahtani,21,Cybersecurity,Riyadh,4.82,91
+S036,Ahmed Alzahrani,21,Data Science,Unknown,3.26,92
+S037,Noura Alshehri,23,MIS,Jeddah,4.01,75
+S038,Huda Alharbi,21,MIS,Abha,2.39,96
+S039,Reem Alzahrani,22,Cybersecurity,Dammam,4.79,59
+S040,Reem Alharbi,18,Cybersecurity,Riyadh,2.22,68
+S041,Faisal Alotaibi,22,Computer Science,Dammam,4.64,70
+S042,Faisal Alzahrani,23,MIS,Unknown,3.31,89
+S043,Omar Alghamdi,22,Data Science,Dammam,4.80,61
+S044,Sara Alghamdi,20,MIS,Unknown,4.67,90
+S045,Lama Alghamdi,20,MIS,Dammam,3.81,100
+S046,Ahmed Alqahtani,23,Computer Science,Dammam,3.52,71
+S047,Sara Alotaibi,18,Data Science,Abha,4.49,57
+S048,Noura Alghamdi,18,MIS,Jeddah,3.91,76
+S049,Huda Alotaibi,20,Cybersecurity,Unknown,3.68,62
+S050,Omar Alzahrani,19,Computer Science,Riyadh,4.50,92
+S051,Reem Aldosari,20,Cybersecurity,Jeddah,2.13,78
+S052,Ahmed Almutairi,18,MIS,Jeddah,4.05,97
+S053,Reem Almutairi,19,MIS,Abha,4.92,64
+S054,Sara Alzahrani,21,Computer Science,Unknown,4.64,56
+S055,Sara Almutairi,20,Unknown,Abha,4.41,70
+S056,Khalid Almutairi,22,Computer Science,Riyadh,3.15,57
+S057,Omar Alshehri,25,Computer Science,Jeddah,4.45,84
+S058,Yousef Alqahtani,23,MIS,Jeddah,2.67,97
+S059,Noura Alharbi,21,Cybersecurity,Unknown,2.84,59
+S060,Yousef Alotaibi,21,Unknown,Abha,4.04,76
+S061,Reem Alshehri,23,Data Science,Riyadh,4.63,71
+S062,Ahmed Alotaibi,20,MIS,Riyadh,2.33,82
+S063,Huda Alsubaie,23,MIS,Abha,3.82,87
+S064,Reem Alotaibi,19,Cybersecurity,Jeddah,2.76,100
+S065,Sara Alharbi,24,Data Science,Jeddah,3.09,59
+S066,Yousef Alzahrani,23,MIS,Riyadh,4.16,74
+S067,Khalid Alshehri,22,Cybersecurity,Dammam,3.21,73
+S068,Yousef Alshehri,20,Computer Science,Abha,3.99,79
+S069,Omar Alsubaie,21,MIS,Abha,3.64,55
+S070,Yousef Alsubaie,22,MIS,Jeddah,3.29,92
+S071,Reem Alghamdi,23,Cybersecurity,Abha,3.33,68
+S072,Ahmed Aldosari,25,Computer Science,Riyadh,2.85,97
+S073,Faisal Alqahtani,23,Data Science,Jeddah,4.02,69
+S074,Lama Alotaibi,21,Computer Science,Riyadh,2.14,85
+S075,Lama Alharbi,19,Cybersecurity,Abha,4.66,91
+S076,Ahmed Alsubaie,21,Cybersecurity,Abha,3.20,64
+S077,Yousef Almutairi,18,Data Science,Abha,2.66,99
+S078,Sara Aldosari,25,Data Science,Jeddah,4.75,62
+S079,Khalid Alharbi,25,Computer Science,Abha,4.00,90
+S080,Ahmed Alshehri,21,Cybersecurity,Abha,4.49,90
+S081,Noura Alotaibi,25,Computer Science,Abha,3.35,70
+S082,Faisal Almutairi,22,Cybersecurity,Jeddah,2.82,59
+S083,Noura Aldosari,22,Unknown,Dammam,3.01,89
+S084,Noura Alsubaie,19,Computer Science,Jeddah,3.48,99
+S085,Lama Alqahtani,20,Computer Science,Riyadh,3.24,76
+S086,Lama Aldosari,25,Cybersecurity,Riyadh,2.62,81
+S087,Lama Alsubaie,24,Data Science,Abha,3.43,77
+S088,Sara Alshehri,22,Cybersecurity,Abha,3.61,89
+S089,Noura Alzahrani,21,Cybersecurity,Jeddah,2.82,86
+S090,Yousef Alharbi,18,Cybersecurity,Dammam,4.01,76

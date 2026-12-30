@@ -1,0 +1,8 @@
+type_of_change,column,count
+standardized_text,name,4
+removed_duplicate_rows,all,10
+filled_missing_with_median (21),age,6
+filled_missing_with_median (3.48),gpa,8
+filled_missing_with_median (76),attendance_pct,6
+filled_missing_with_Unknown,major,5
+filled_missing_with_Unknown,city,7
